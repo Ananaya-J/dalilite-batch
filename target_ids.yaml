@@ -1,0 +1,12 @@
+# DaliLite 4-char ID mapping for target structures
+targets:
+  1rtd_RT_chain_A: "1rtd"
+  4MH8_RT_chain_A: "4MH8"
+  6ar1_RT_chain_A: "6ar1"
+  7v9u_RT_chain_A: "7v9u"
+  8ygj_RT_chain_E: "8ygj"
+  PE2_RT: "PE2r"
+  PEmax_RT: "PEmx"
+  PEmax_deltaRNaseH_RT: "PEdR"
+  Tf1-RT: "Tf1r"
+  TGIRT_III_GsI_IIC_RT: "TGRT"

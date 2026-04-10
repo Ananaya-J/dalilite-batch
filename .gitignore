@@ -1,0 +1,9 @@
+DAT/
+tmp_worker_*/
+work/
+*.csv
+*.log
+fort.*
+*.dccp
+wolf_output
+dalicon_input
